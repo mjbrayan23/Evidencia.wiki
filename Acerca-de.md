@@ -1,0 +1,1 @@
+Esta es una aplicación desarrollada como parte del proyecto final para el curso de Computación en Java. La aplicación permite la administración de citas médicas, incluyendo funcionalidades para registrar doctores y pacientes y programar citas.
